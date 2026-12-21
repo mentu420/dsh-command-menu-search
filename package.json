@@ -1,18 +1,23 @@
 {
-  "name": "dsh-find-in-sessions",
-  "version": "0.3.1",
-  "description": "Ctrl+F cross-session keyword search for DeepSeek Harness, backed by a local SQLite FTS5 index",
+  "name": "dsh-command-menu-search",
+  "version": "0.6.0",
+  "description": "Ctrl/Cmd+F in-session search and Ctrl/Cmd+Shift+F Codex-style command menu for DeepSeek Harness, backed by a local SQLite FTS5 index",
   "type": "module",
   "main": "lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./client": "./lib/client.js"
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
   },
   "files": [
     "lib/index.js",
     "lib/client.js",
     "lib/store.js",
+    "lib/workspace.js",
     "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"
@@ -31,11 +36,14 @@
     "node": "^24.22.3 || >=26.13.1",
     "dsh": ">=0.3.0-rc.2 <0.4.0-0"
   },
+  "icon": "./icon.svg",
   "keywords": [
     "dsh",
     "dsh-plugin",
     "search",
-    "session"
+    "session",
+    "command-menu",
+    "workspace-search"
   ],
   "author": {
     "name": "ChengGuanjin666",
