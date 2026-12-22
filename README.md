@@ -30,14 +30,14 @@ kind: "package-bundle"
 从本地目录安装（开发时用）：
 
 ```sh
-dsh plugin --profile <profile> add /path/to/dsh-find-in-sessions
+dsh plugin --profile <profile> add /path/to/dsh-command-menu-search
 ```
 
 Desktop 可以直接在 **插件** → **添加插件** 里选择这个目录；也可以退出应用后用 CLI 对 `--profile desktop` 操作。如果使用 npx 启动 harness，在命令前加 `npx @deepseek-ai/dsh`。
 
 安装或更新后需要重新加载窗口（`Cmd/Ctrl+R`）。修改了宿主半 `lib/index.js` 或 `lib/store.js` 后，必须完全重启 DSH 才会重新加载路由与索引逻辑；只改 `lib/client.js` 时刷新页面即可。
 
-从 GitHub 或 npm 安装时使用包名 `dsh-command-menu-search`。仓库目录当前仍保留为 `dsh-find-in-sessions`，数据库路径和 localStorage 键也沿用旧前缀，保证升级后不丢已有索引和用户设置。
+从 GitHub 或 npm 安装时使用包名 `dsh-command-menu-search`。数据库路径和 localStorage 键仍沿用 `dsh-find-in-sessions` 前缀，保证升级后不丢已有索引和用户设置。
 
 ### 兼容性
 
@@ -219,4 +219,4 @@ node --check lib/workspace.js
 
 ## License
 
-MIT
+MIT。见 [LICENSE](LICENSE)；上游仓库为 [ChengGuanjin666/dsh-find-in-sessions](https://github.com/ChengGuanjin666/dsh-find-in-sessions)，版权归 ChengGuanjin666 所有。
