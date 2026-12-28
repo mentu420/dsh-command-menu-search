@@ -1,6 +1,6 @@
 {
   "name": "dsh-command-menu-search",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "description": "Ctrl/Cmd+F in-session search and Ctrl/Cmd+Shift+F Codex-style command menu for DeepSeek Harness, backed by a local SQLite FTS5 index",
   "type": "module",
   "main": "lib/index.js",
@@ -34,7 +34,7 @@
   },
   "engines": {
     "node": "^24.22.3 || >=26.13.1",
-    "dsh": ">=0.3.0-rc.2 <0.4.0-0"
+    "dsh": "^0.4.0-rc.1"
   },
   "icon": "./icon.svg",
   "keywords": [
@@ -52,11 +52,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ChengGuanjin666/dsh-find-in-sessions.git"
+    "url": "git+https://github.com/mentu420/dsh-command-menu-search.git"
   },
-  "homepage": "https://github.com/ChengGuanjin666/dsh-find-in-sessions#readme",
+  "homepage": "https://github.com/mentu420/dsh-command-menu-search#readme",
   "bugs": {
-    "url": "https://github.com/ChengGuanjin666/dsh-find-in-sessions/issues"
+    "url": "https://github.com/mentu420/dsh-command-menu-search/issues"
   },
   "license": "MIT"
 }

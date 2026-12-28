@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.0 — 2026-12-28
+
+### 适配 DSH 0.4.0
+
+- `engines.dsh` 调整为 `^0.4.0-rc.1`，不再兼容 DSH 0.3 及更早版本。
+- 移除 `upstream` remote，仓库地址与 issue 入口改为自有仓库。
+- 核对 0.4.0 合约：`sessionPersistence` 的 `list / stat / open` 与读句柄、`session/event` / `session/created` / `session/disposed`、`ctx.sessions.binding`、`uiWorkspace.openSession`、`sidebarRight.openResource`、`slots.register` 均保留。
+
 ## 0.6.0 — 2026-12-21
 
 ### 变更

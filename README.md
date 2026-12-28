@@ -41,7 +41,7 @@ Desktop 可以直接在 **插件** → **添加插件** 里选择这个目录；
 
 ### 兼容性
 
-- DeepSeek Harness：`>=0.3.0-rc.2 <0.4.0-0`（见 `package.json` 的 `engines.dsh`）
+- DeepSeek Harness：`^0.4.0-rc.1`（见 `package.json` 的 `engines.dsh`）
 - Node.js：`^24.22.3 || >=26.13.1`（使用内置 `node:sqlite` + FTS5）
 - 可选侧栏：`dsh-better-sidebar`（实测 0.35.1）。仅用于会话命中、工具命中的侧栏预览；文件/文本命中使用 DSH 原生右侧栏，不依赖它
 
