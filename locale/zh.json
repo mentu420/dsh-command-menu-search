@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "会话搜索与命令菜单",
-    "description": "Ctrl/Cmd+F 搜索当前会话，Ctrl/Cmd+Shift+F 打开 Codex 风格命令菜单（聊天、操作、文件、文本），回车跳转到命中位置并高亮。"
+    "description": "Ctrl/Cmd+F 搜索当前会话，Ctrl/Cmd+Shift+F 打开 Codex 风格命令菜单（聊天、操作、文件、文本），回车跳转到命中位置并高亮。",
+    "detail": "docs/DETAIL.zh.md"
   }
 }

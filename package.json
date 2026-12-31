@@ -1,6 +1,6 @@
 {
   "name": "dsh-command-menu-search",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "Ctrl/Cmd+F in-session search and Ctrl/Cmd+Shift+F Codex-style command menu for DeepSeek Harness, backed by a local SQLite FTS5 index",
   "type": "module",
   "main": "lib/index.js",
@@ -8,7 +8,8 @@
     ".": "./lib/index.js",
     "./client": "./lib/client.js",
     "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg"
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
   },
   "files": [
     "lib/index.js",
@@ -17,12 +18,15 @@
     "lib/workspace.js",
     "cordis.patch.yml",
     "locale/*.json",
+    "docs",
     "icon.svg",
     "README.md",
+    "README.zh.md",
     "CHANGELOG.md",
     "LICENSE"
   ],
   "dsh": {
+    "manifestVersion": 1,
     "bundle": {
       "patch": "./cordis.patch.yml"
     },
@@ -58,5 +62,13 @@
   "bugs": {
     "url": "https://github.com/mentu420/dsh-command-menu-search/issues"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "verify": "node --check lib/index.js && node --check lib/client.js && node --check lib/store.js && node --check lib/workspace.js && node scripts/verify-package.mjs && npm pack --dry-run --ignore-scripts",
+    "prepack": "npm run verify",
+    "prepublishOnly": "npm run verify"
+  }
 }

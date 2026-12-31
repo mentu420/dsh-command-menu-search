@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Session Search & Command Menu",
-    "description": "Ctrl/Cmd+F finds in the current conversation; Ctrl/Cmd+Shift+F opens a Codex-style command menu for chats, actions, files, and text, then jumps to and highlights a match."
+    "description": "Ctrl/Cmd+F finds in the current conversation; Ctrl/Cmd+Shift+F opens a Codex-style command menu for chats, actions, files, and text, then jumps to and highlights a match.",
+    "detail": "docs/DETAIL.md"
   }
 }

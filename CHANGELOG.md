@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.1 — 2026-12-30
+
+### 变更
+
+- 首次发布到 npm：补齐 `publishConfig`、`dsh.manifestVersion`、`exports ./package.json`、docs 与中文 README、CI/Release 工作流与发布前校验脚本。
+- 自述文件按 `dsh-run-scripts` 格式补齐英文 `README.md` 与中文 `README.zh.md`，补充动态命令与设置入口说明。
+- 新增本地化插件详情页与特性预览图。
+
 ## 0.7.0 — 2026-12-28
 
 ### 适配 DSH 0.4.0
